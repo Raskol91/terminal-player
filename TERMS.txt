@@ -1,0 +1,25 @@
+Terminal Player terms of use
+Version 1 • December 10, 2026
+
+Terminal Player is an independent, open-source Windows terminal player.
+The MIT license covers the project's original code and documentation.
+Spotify's terms govern use of its services, platform, content, and artwork.
+https://www.spotify.com/legal/end-user-agreement/
+
+Use the Spotify integration for private, personal listening with your own
+Spotify credentials. Keep your API key and tokens private. You agree to
+refrain from altering or making derivative works from Spotify's platform,
+service, or content. Refrain from reverse engineering, decompiling, or
+otherwise converting them to human-readable form, to the extent permitted
+by applicable law.
+
+Terminal Player's maintainers are responsible for Terminal Player. To the
+extent allowed by law, Spotify and other third parties have no liability
+for Terminal Player. The project makes no promises on Spotify's behalf.
+Spotify's platform, service, and content are provided as is. To the extent
+permitted by law, the project disclaims implied warranties, including
+merchantability, fitness for a particular purpose, and non-infringement.
+
+Spotify is a third-party beneficiary of these terms and may enforce them
+directly. Review PRIVACY.md for local storage details and steps to disconnect
+your account.

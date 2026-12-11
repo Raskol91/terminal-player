@@ -1,4 +1,4 @@
-# Terminal Player
+# Terminal Player For Spotify
 
 Play your Spotify library in Windows Terminal. A stripped down minimal experience that doesn't distract you from enjoying your music. The best part it uses 1/10th the memory of the desktop application. 
 

@@ -1,6 +1,6 @@
 # Terminal Player
 
-Play your Spotify library in Windows Terminal. Browse a playlist with the album cover in view, then press `Tab` to pick your next song.
+Play your Spotify library in Windows Terminal. A stripped down minimal experience that doesn't distract you from enjoying your music. The best part it uses 1/10th the memory of the desktop application. 
 
 **[Download for Windows x64](https://github.com/Raskol91/terminal-player/releases/latest/download/term-player-windows-amd64.zip)** · [Setup guide](SETUP.md) · [Keyboard shortcuts](#keyboard-shortcuts)
 

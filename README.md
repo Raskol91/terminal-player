@@ -4,8 +4,8 @@ Play your Spotify library in Windows Terminal. A stripped down minimal experienc
 
 **[Download for Windows x64](https://github.com/Raskol91/terminal-player/releases/latest/download/term-player-windows-amd64.zip)** · [Setup guide](SETUP.md) · [Keyboard shortcuts](#keyboard-shortcuts)
 
-![Windows Terminal playing See You Again (feat. Kali Uchis) by Tyler, The Creator, with the Flower Boy cover above the Alt Music playlist.](<img width="1383" height="851" alt="image" src="https://github.com/user-attachments/assets/a2da1bb8-4631-49d1-a04e-abc1baf765df" />
-) 
+<img width="1383" height="851" alt="image" src="https://github.com/user-attachments/assets/42e2954f-3f6b-4f5d-bade-9233c8103274" />
+
 
 *“See You Again” playing in Alt Music with shuffle off. The arrow marks the current track.* [Listen on Spotify](https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB)
 
